@@ -1,0 +1,20 @@
+name: PerPlayerPVP
+version: '1.0-SNAPSHOT'
+main: dev.piny.perPlayerPVP.PerPlayerPVP
+api-version: '1.21'
+prefix: PerPlayerPVP
+authors: [ Ember <mcmods@piny.dev> ]
+description: Lets individual players decide if they want PVP enabled.
+permissions:
+  p2pvp.set:
+    description: Lets players set their own PVP preference.
+    default: true
+  p2pvp.edit:
+    description: Lets players edit other players' PVP preferences.
+    default: op
+  p2pvp.edit.invisible:
+    description: Lets players edit other players' PVP preferences without notifying them.
+    default: op
+  p2pvp.manage:
+    description: Lets players manage the config via the pvpManage command.
+    default: op
